@@ -6,11 +6,11 @@
 
 Name:           imgui
 Version:        1.93.1
-Release:        1
+Release:        2
 Summary:        Immediate Mode Graphical User interface for C++ with minimal dependencies
 License:        MIT
 Group:          System/Libraries
-URL:            https://www.dearimgui.org
+URL:            https://github.com/ocornut/imgui
 Source:         https://github.com/ocornut/imgui/archive/v%{version}/%{name}-%{version}.tar.gz
 BuildRequires:  make
 BuildRequires:	vulkan-headers
